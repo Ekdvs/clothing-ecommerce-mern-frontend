@@ -7,7 +7,7 @@ const Cart = () => {
   const [cartItems, setCartItems] = useState([]);
   const navigate = useNavigate();
 
-  // ✅ Fetch logged-in user's cart
+  //Fetch logged-in user's cart
   const fetchCart = async () => {
     const token = localStorage.getItem("accessToken");
     if (!token) {
