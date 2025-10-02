@@ -30,10 +30,10 @@ const CartItem = ({ item, onUpdate, onRemove }) => {
           className="w-16 border rounded px-2 py-1 text-center"
         />
         <button
-          onClick={onRemove}
-          className="text-red-500 font-bold hover:underline"
+        onClick={onRemove}
+        className="w-full py-3 rounded-lg bg-gradient-to-r from-red-400 to-red-600 text-white font-semibold shadow-md hover:from-red-600 hover:to-red-400 active:scale-95 transition-all duration-200"
         >
-          ✕
+        ✕
         </button>
       </div>
     </div>

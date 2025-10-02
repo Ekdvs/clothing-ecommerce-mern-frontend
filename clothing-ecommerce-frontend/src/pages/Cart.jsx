@@ -81,12 +81,9 @@ const Cart = () => {
         <button
           onClick={() => navigate("/checkout")}
           disabled={cartItems.length === 0}
-          className={`px-4 py-2 rounded text-white ${
-            cartItems.length === 0
-              ? "bg-gray-400 cursor-not-allowed"
-              : "bg-green-600 hover:bg-green-700"
-          }`}
+          className="w-full py-3 rounded-lg bg-gradient-to-r from-green-400 to-green-600 text-white font-semibold shadow-md hover:from-green-600 hover:to-green-400 active:scale-95 transition-all duration-200"
         >
+        
           Checkout
         </button>
       </div>

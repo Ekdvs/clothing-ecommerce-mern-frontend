@@ -81,8 +81,8 @@ const ProductDetail = () => {
             />
             <button
               onClick={addToCart}
-              className="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700"
-            >
+              className="w-full py-3 rounded-lg bg-gradient-to-r from-green-400 to-green-600 text-white font-semibold shadow-md hover:from-green-600 hover:to-green-400 active:scale-95 transition-all duration-200"
+        >
               Add to Cart
             </button>
           </div>

@@ -29,8 +29,8 @@ const Navbar = () => {
           {logged ? (
             <button
               onClick={logout}
-              className="bg-red-500 text-white px-3 py-1 rounded"
-            >
+              className="w-full py-3 rounded-lg bg-gradient-to-r from-green-400 to-green-600 text-white font-semibold shadow-md hover:from-green-600 hover:to-green-400 active:scale-95 transition-all duration-200"
+        >
               Logout
             </button>
           ) : (
